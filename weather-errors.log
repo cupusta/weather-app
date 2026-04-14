@@ -1,0 +1,109 @@
+2026-04-14 14:53:50 [INFO ] com.example.weatherapp.DatabaseService - База данных инициализирована
+2026-04-14 14:53:57 [INFO ] com.example.weatherapp.WeatherService - Поиск города: ке
+2026-04-14 14:53:58 [INFO ] com.example.weatherapp.WeatherService - Поиск города: кем
+2026-04-14 14:53:58 [INFO ] com.example.weatherapp.WeatherService - Поиск города: кеме
+2026-04-14 14:53:58 [INFO ] com.example.weatherapp.WeatherService - Поиск города: кемер
+2026-04-14 14:53:59 [INFO ] com.example.weatherapp.WeatherService - Поиск города: кемеро
+2026-04-14 14:53:59 [INFO ] com.example.weatherapp.WeatherService - Поиск города: кемеров
+2026-04-14 14:53:59 [INFO ] com.example.weatherapp.WeatherService - Поиск города: кемерово
+2026-04-14 14:54:02 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Kemerovo, Kemerovo Oblast–Kuzbass, RU
+2026-04-14 14:54:02 [INFO ] com.example.weatherapp.MainApp - Пользователь выбрал город: Kemerovo, Kemerovo Oblast–Kuzbass, RU
+2026-04-14 14:54:02 [ERROR] com.example.weatherapp.MainApp - Ошибка поиска
+com.example.weatherapp.WeatherException: Ошибка поиска города
+	at com.example.weatherapp/com.example.weatherapp.WeatherService.searchCities(WeatherService.java:51)
+	at com.example.weatherapp/com.example.weatherapp.MainApp.lambda$start$2(MainApp.java:50)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.IllegalArgumentException: Illegal character in query at index 56: http://api.openweathermap.org/geo/1.0/direct?q=Kemerovo, Kemerovo Oblast–Kuzbass, RU&limit=5&appid=f7766a612b6266fdeef71537eb025cf5
+	at java.base/java.net.URI.create(URI.java:932)
+	at com.example.weatherapp/com.example.weatherapp.WeatherService.get(WeatherService.java:140)
+	at com.example.weatherapp/com.example.weatherapp.WeatherService.searchCities(WeatherService.java:35)
+	... 2 common frames omitted
+Caused by: java.net.URISyntaxException: Illegal character in query at index 56: http://api.openweathermap.org/geo/1.0/direct?q=Kemerovo, Kemerovo Oblast–Kuzbass, RU&limit=5&appid=f7766a612b6266fdeef71537eb025cf5
+	at java.base/java.net.URI$Parser.fail(URI.java:2995)
+	at java.base/java.net.URI$Parser.checkChars(URI.java:3166)
+	at java.base/java.net.URI$Parser.parseHierarchical(URI.java:3254)
+	at java.base/java.net.URI$Parser.parse(URI.java:3196)
+	at java.base/java.net.URI.<init>(URI.java:645)
+	at java.base/java.net.URI.create(URI.java:930)
+	... 4 common frames omitted
+2026-04-14 14:54:02 [INFO ] com.example.weatherapp.DatabaseService - Город сохранён в БД: Kemerovo
+2026-04-14 14:54:02 [INFO ] com.example.weatherapp.WeatherService - Запрос текущей погоды: lat=55.3550907, lon=86.0871213
+2026-04-14 14:54:03 [INFO ] com.example.weatherapp.WeatherService - Запрос прогноза: lat=55.3550907, lon=86.0871213
+2026-04-14 14:54:03 [INFO ] com.example.weatherapp.MainApp - Погода отображена для города: Кемерово
+2026-04-14 14:54:28 [INFO ] com.example.weatherapp.DatabaseService - База данных инициализирована
+2026-04-14 14:54:29 [INFO ] com.example.weatherapp.MainApp - Загружаем последний город из БД: Kemerovo
+2026-04-14 14:54:29 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Kemerovo, Kemerovo Oblast–Kuzbass, RU
+2026-04-14 14:54:29 [ERROR] com.example.weatherapp.MainApp - Ошибка поиска
+com.example.weatherapp.WeatherException: Ошибка поиска города
+	at com.example.weatherapp/com.example.weatherapp.WeatherService.searchCities(WeatherService.java:51)
+	at com.example.weatherapp/com.example.weatherapp.MainApp.lambda$start$2(MainApp.java:50)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.IllegalArgumentException: Illegal character in query at index 56: http://api.openweathermap.org/geo/1.0/direct?q=Kemerovo, Kemerovo Oblast–Kuzbass, RU&limit=5&appid=f7766a612b6266fdeef71537eb025cf5
+	at java.base/java.net.URI.create(URI.java:932)
+	at com.example.weatherapp/com.example.weatherapp.WeatherService.get(WeatherService.java:140)
+	at com.example.weatherapp/com.example.weatherapp.WeatherService.searchCities(WeatherService.java:35)
+	... 2 common frames omitted
+Caused by: java.net.URISyntaxException: Illegal character in query at index 56: http://api.openweathermap.org/geo/1.0/direct?q=Kemerovo, Kemerovo Oblast–Kuzbass, RU&limit=5&appid=f7766a612b6266fdeef71537eb025cf5
+	at java.base/java.net.URI$Parser.fail(URI.java:2995)
+	at java.base/java.net.URI$Parser.checkChars(URI.java:3166)
+	at java.base/java.net.URI$Parser.parseHierarchical(URI.java:3254)
+	at java.base/java.net.URI$Parser.parse(URI.java:3196)
+	at java.base/java.net.URI.<init>(URI.java:645)
+	at java.base/java.net.URI.create(URI.java:930)
+	... 4 common frames omitted
+2026-04-14 14:54:29 [INFO ] com.example.weatherapp.WeatherService - Запрос текущей погоды: lat=55.3550907, lon=86.0871213
+2026-04-14 14:54:29 [INFO ] com.example.weatherapp.WeatherService - Запрос прогноза: lat=55.3550907, lon=86.0871213
+2026-04-14 14:54:29 [INFO ] com.example.weatherapp.MainApp - Погода отображена для города: Кемерово
+2026-04-14 14:54:32 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Мо
+2026-04-14 14:54:32 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Мос
+2026-04-14 14:54:32 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Моск
+2026-04-14 14:54:33 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Москв
+2026-04-14 14:54:33 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Москва
+2026-04-14 14:54:36 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Moscow, Moscow, RU
+2026-04-14 14:54:36 [INFO ] com.example.weatherapp.MainApp - Пользователь выбрал город: Moscow, Moscow, RU
+2026-04-14 14:54:36 [ERROR] com.example.weatherapp.MainApp - Ошибка поиска
+com.example.weatherapp.WeatherException: Ошибка поиска города
+	at com.example.weatherapp/com.example.weatherapp.WeatherService.searchCities(WeatherService.java:51)
+	at com.example.weatherapp/com.example.weatherapp.MainApp.lambda$start$2(MainApp.java:50)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.IllegalArgumentException: Illegal character in query at index 54: http://api.openweathermap.org/geo/1.0/direct?q=Moscow, Moscow, RU&limit=5&appid=f7766a612b6266fdeef71537eb025cf5
+	at java.base/java.net.URI.create(URI.java:932)
+	at com.example.weatherapp/com.example.weatherapp.WeatherService.get(WeatherService.java:140)
+	at com.example.weatherapp/com.example.weatherapp.WeatherService.searchCities(WeatherService.java:35)
+	... 2 common frames omitted
+Caused by: java.net.URISyntaxException: Illegal character in query at index 54: http://api.openweathermap.org/geo/1.0/direct?q=Moscow, Moscow, RU&limit=5&appid=f7766a612b6266fdeef71537eb025cf5
+	at java.base/java.net.URI$Parser.fail(URI.java:2995)
+	at java.base/java.net.URI$Parser.checkChars(URI.java:3166)
+	at java.base/java.net.URI$Parser.parseHierarchical(URI.java:3254)
+	at java.base/java.net.URI$Parser.parse(URI.java:3196)
+	at java.base/java.net.URI.<init>(URI.java:645)
+	at java.base/java.net.URI.create(URI.java:930)
+	... 4 common frames omitted
+2026-04-14 14:54:36 [INFO ] com.example.weatherapp.DatabaseService - Город сохранён в БД: Moscow
+2026-04-14 14:54:36 [INFO ] com.example.weatherapp.WeatherService - Запрос текущей погоды: lat=55.7504461, lon=37.6174943
+2026-04-14 14:54:36 [INFO ] com.example.weatherapp.WeatherService - Запрос прогноза: lat=55.7504461, lon=37.6174943
+2026-04-14 14:54:37 [INFO ] com.example.weatherapp.MainApp - Погода отображена для города: Москва
+2026-04-14 15:00:13 [INFO ] com.example.weatherapp.DatabaseService - База данных инициализирована
+2026-04-14 15:00:14 [INFO ] com.example.weatherapp.MainApp - Загружаем последний город из БД: Moscow
+2026-04-14 15:00:14 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Moscow, Moscow, RU
+2026-04-14 15:00:14 [INFO ] com.example.weatherapp.WeatherService - Запрос текущей погоды: lat=55.7504461, lon=37.6174943
+2026-04-14 15:00:14 [ERROR] com.example.weatherapp.MainApp - Ошибка поиска
+com.example.weatherapp.WeatherException: Ошибка поиска города
+	at com.example.weatherapp/com.example.weatherapp.WeatherService.searchCities(WeatherService.java:51)
+	at com.example.weatherapp/com.example.weatherapp.MainApp.lambda$start$2(MainApp.java:50)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.IllegalArgumentException: Illegal character in query at index 54: http://api.openweathermap.org/geo/1.0/direct?q=Moscow, Moscow, RU&limit=5&appid=f7766a612b6266fdeef71537eb025cf5
+	at java.base/java.net.URI.create(URI.java:932)
+	at com.example.weatherapp/com.example.weatherapp.WeatherService.get(WeatherService.java:140)
+	at com.example.weatherapp/com.example.weatherapp.WeatherService.searchCities(WeatherService.java:35)
+	... 2 common frames omitted
+Caused by: java.net.URISyntaxException: Illegal character in query at index 54: http://api.openweathermap.org/geo/1.0/direct?q=Moscow, Moscow, RU&limit=5&appid=f7766a612b6266fdeef71537eb025cf5
+	at java.base/java.net.URI$Parser.fail(URI.java:2995)
+	at java.base/java.net.URI$Parser.checkChars(URI.java:3166)
+	at java.base/java.net.URI$Parser.parseHierarchical(URI.java:3254)
+	at java.base/java.net.URI$Parser.parse(URI.java:3196)
+	at java.base/java.net.URI.<init>(URI.java:645)
+	at java.base/java.net.URI.create(URI.java:930)
+	... 4 common frames omitted
+2026-04-14 15:00:15 [INFO ] com.example.weatherapp.WeatherService - Запрос прогноза: lat=55.7504461, lon=37.6174943
+2026-04-14 15:00:15 [INFO ] com.example.weatherapp.MainApp - Погода отображена для города: Москва
