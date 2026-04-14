@@ -27,6 +27,7 @@ public class MainApp extends Application {
     private VBox weatherBox;
     private VBox forecastBox;
     private CityResult selectedCity;
+    private boolean isSettingText = false;
 
     @Override
     public void start(Stage stage) {
@@ -41,6 +42,7 @@ public class MainApp extends Application {
         suggestionList.setPrefWidth(300);
 
         searchField.textProperty().addListener((obs, oldVal, newVal) -> {
+            if (isSettingText) return;  // ← игнорируем программную смену текста
             if (newVal.length() < 2) {
                 suggestionList.setVisible(false);
                 return;
@@ -64,7 +66,9 @@ public class MainApp extends Application {
             CityResult city = suggestionList.getSelectionModel().getSelectedItem();
             if (city != null) {
                 selectedCity = city;
+                isSettingText = true;           // ← блокируем listener
                 searchField.setText(city.toString());
+                isSettingText = false;          // ← разблокируем
                 suggestionList.setVisible(false);
                 log.info("Пользователь выбрал город: {}", city);
                 dbService.saveCity(city);
@@ -112,7 +116,9 @@ public class MainApp extends Application {
         if (last != null) {
             log.info("Загружаем последний город из БД: {}", last.name);
             selectedCity = last;
+            isSettingText = true;
             searchField.setText(last.toString());
+            isSettingText = false;
             loadWeather(last);
         }
     }

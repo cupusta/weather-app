@@ -107,3 +107,35 @@ Caused by: java.net.URISyntaxException: Illegal character in query at index 54: 
 	... 4 common frames omitted
 2026-04-14 15:00:15 [INFO ] com.example.weatherapp.WeatherService - Запрос прогноза: lat=55.7504461, lon=37.6174943
 2026-04-14 15:00:15 [INFO ] com.example.weatherapp.MainApp - Погода отображена для города: Москва
+2026-04-14 17:20:29 [INFO ] com.example.weatherapp.DatabaseService - База данных инициализирована
+2026-04-14 17:20:30 [INFO ] com.example.weatherapp.MainApp - Загружаем последний город из БД: Moscow
+2026-04-14 17:20:30 [INFO ] com.example.weatherapp.WeatherService - Запрос текущей погоды: lat=55.7504461, lon=37.6174943
+2026-04-14 17:20:31 [INFO ] com.example.weatherapp.WeatherService - Запрос прогноза: lat=55.7504461, lon=37.6174943
+2026-04-14 17:20:31 [INFO ] com.example.weatherapp.MainApp - Погода отображена для города: Москва
+2026-04-14 17:20:38 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Ке
+2026-04-14 17:20:38 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Кем
+2026-04-14 17:20:39 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Кеме
+2026-04-14 17:20:39 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Кемер
+2026-04-14 17:20:39 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Кемеро
+2026-04-14 17:20:39 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Кемеров
+2026-04-14 17:20:39 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Кемерово
+2026-04-14 17:20:42 [INFO ] com.example.weatherapp.MainApp - Пользователь выбрал город: Kemerovo, Kemerovo Oblast–Kuzbass, RU
+2026-04-14 17:20:42 [INFO ] com.example.weatherapp.DatabaseService - Город сохранён в БД: Kemerovo
+2026-04-14 17:20:42 [INFO ] com.example.weatherapp.WeatherService - Запрос текущей погоды: lat=55.3550907, lon=86.0871213
+2026-04-14 17:20:42 [INFO ] com.example.weatherapp.WeatherService - Запрос прогноза: lat=55.3550907, lon=86.0871213
+2026-04-14 17:20:43 [INFO ] com.example.weatherapp.MainApp - Погода отображена для города: Кемерово
+2026-04-14 17:20:45 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Но
+2026-04-14 17:20:46 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Нов
+2026-04-14 17:20:46 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Ново
+2026-04-14 17:20:46 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Новос
+2026-04-14 17:20:46 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Новоси
+2026-04-14 17:20:46 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Новосиб
+2026-04-14 17:20:47 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Новосиби
+2026-04-14 17:20:48 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Новосибир
+2026-04-14 17:20:48 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Новосибирс
+2026-04-14 17:20:48 [INFO ] com.example.weatherapp.WeatherService - Поиск города: Новосибирск
+2026-04-14 17:20:49 [INFO ] com.example.weatherapp.MainApp - Пользователь выбрал город: Novosibirsk, Novosibirsk Oblast, RU
+2026-04-14 17:20:50 [INFO ] com.example.weatherapp.DatabaseService - Город сохранён в БД: Novosibirsk
+2026-04-14 17:20:50 [INFO ] com.example.weatherapp.WeatherService - Запрос текущей погоды: lat=55.0282171, lon=82.9234509
+2026-04-14 17:20:50 [INFO ] com.example.weatherapp.WeatherService - Запрос прогноза: lat=55.0282171, lon=82.9234509
+2026-04-14 17:20:50 [INFO ] com.example.weatherapp.MainApp - Погода отображена для города: Новосибирск
